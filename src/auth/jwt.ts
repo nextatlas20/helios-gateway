@@ -1,3 +1,4 @@
 export function verifyJwt(token: string): boolean {
-  return token.length > 0;
+  const [h, p, s] = token.split('.');
+  return Boolean(h && p && s);
 }
