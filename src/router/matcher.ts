@@ -1,3 +1,4 @@
 export function match(path: string): boolean {
-  return path.startsWith('/');
+  const normalized = path.replace(/\/+$/, '') || '/';
+  return normalized.startsWith('/');
 }
