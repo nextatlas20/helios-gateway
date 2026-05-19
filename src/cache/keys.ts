@@ -1,3 +1,3 @@
-export function cacheKey(parts: string[]): string {
-  return parts.join(':');
+export function cacheKey(...parts: string[]): string {
+  return parts.filter(Boolean).join(':');
 }
