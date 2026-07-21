@@ -1,4 +1,4 @@
 export function match(path: string): boolean {
-  const normalized = path.replace(/\/+$/, '') || '/';
+  const normalized = decodeURI(path).replace(/\/+$/, '') || '/';
   return normalized.startsWith('/');
 }
